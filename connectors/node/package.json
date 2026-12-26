@@ -117,7 +117,7 @@
     "@types/node": "^26.6.5",
     "@types/nodemailer": "^8.0.2",
     "axios": "^1.20.0",
-    "nodemailer": "^10.2.1",
+    "nodemailer": "^11.1.0",
     "postmark": "^5.1.0",
     "resend": "^6.34.1",
     "twilio": "^6.2.0",
